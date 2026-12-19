@@ -9,6 +9,7 @@ Free 100% client-side PowerPoint (`.pptx`) tools that run entirely in your brows
 3. **[PowerPoint File Compressor](https://xploreppt.com/tools/pptx-compressor/)** — Shrink oversized `.pptx` files in the browser without uploading.
 4. **[Markdown to PowerPoint Converter](https://xploreppt.com/tools/markdown-to-pptx/)** — Convert Markdown outlines directly into editable `.pptx` slides.
 5. **[CSV to PowerPoint Chart Generator](https://xploreppt.com/tools/csv-to-ppt-chart/)** — Turn CSV tables into native PowerPoint charts.
+6. **[PowerPoint to Markdown & Text Outline Extractor](https://xploreppt.com/tools/pptx-to-markdown/)** — Convert any `.pptx` presentation into clean Markdown headings, bullet lists, and speaker notes locally in the browser for ChatGPT, Notion, or Obsidian.
 
 ## More Resources
 
